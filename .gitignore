@@ -1,0 +1,12 @@
+token.txt
+*.sqlite3*
+__pycache__/
+.venv/
+.env
+edge-temp/
+outreach.local.md
+.env.*
+*.db*
+*.log
+*.key
+*.pem
