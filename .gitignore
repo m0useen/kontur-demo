@@ -10,3 +10,6 @@ outreach.local.md
 *.log
 *.key
 *.pem
+!tour-bot/.env.example
+tour-bot/data/
+.pytest_cache/
